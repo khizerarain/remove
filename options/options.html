@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Remove — Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="header">
+        <img src="../icons/icon48.png" width="40" height="40" alt="" />
+        <div>
+          <h1>Remove</h1>
+          <p>Manage saved removals, export backups, and check sync usage.</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Sync storage</h2>
+          <span id="usageLabel" class="pill">—</span>
+        </div>
+        <div class="bar"><div id="usageBar" class="bar-fill"></div></div>
+        <p class="hint">Rules sync with your Chrome account. Keep large sets trimmed if sync fills up.</p>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Backup</h2>
+        </div>
+        <div class="row">
+          <button type="button" class="btn primary" id="exportBtn">Export JSON</button>
+          <label class="btn file">
+            Import JSON
+            <input type="file" id="importFile" accept="application/json,.json" hidden />
+          </label>
+          <label class="check">
+            <input type="checkbox" id="mergeImport" checked />
+            Merge on import
+          </label>
+        </div>
+        <p class="status" id="status" aria-live="polite"></p>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>All sites</h2>
+          <span id="siteCount" class="pill">0</span>
+        </div>
+        <div id="siteList" class="site-list"></div>
+        <p class="empty" id="empty">No saved removals yet.</p>
+      </section>
+    </main>
+    <script src="../lib/storage.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

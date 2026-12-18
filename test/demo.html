@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Remove demo page</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        background: #f6f1e7;
+        color: #1c1917;
+      }
+      .sticky {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        background: #9f1239;
+        color: white;
+        padding: 14px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: 1fr 260px;
+        gap: 24px;
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 28px 20px 80px;
+      }
+      article {
+        background: white;
+        padding: 28px;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+      }
+      #cookie-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #1c1917;
+        color: #fafaf9;
+        padding: 16px 20px;
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: center;
+      }
+      #promo-sidebar {
+        background: #fff7ed;
+        border: 1px solid #fdba74;
+        border-radius: 12px;
+        padding: 16px;
+      }
+      #recommended {
+        margin-top: 24px;
+        padding: 16px;
+        background: #eef2ff;
+        border-radius: 10px;
+      }
+      button {
+        font: inherit;
+        padding: 8px 12px;
+        border-radius: 8px;
+        border: 0;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sticky" id="top-banner">
+      <strong>Annoying sticky banner</strong>
+      <span>Subscribe now — limited offer</span>
+    </div>
+    <div class="layout">
+      <article>
+        <h1>Demo article</h1>
+        <p>
+          Use this page to test Remove. Pick the sticky banner, the cookie bar,
+          the sidebar promo, or the recommended block. Reload after removing to
+          confirm rules stick.
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec
+          odio. Praesent libero. Sed cursus ante dapibus diam.
+        </p>
+        <div id="recommended">
+          <h2>Recommended for you</h2>
+          <p>Distracting related links and video embeds would go here.</p>
+        </div>
+      </article>
+      <aside id="promo-sidebar">
+        <h2>Promo sidebar</h2>
+        <p>Buy more stuff. Watch this ad. Join our newsletter.</p>
+        <button type="button">Sign up</button>
+      </aside>
+    </div>
+    <div id="cookie-bar">
+      <span>We use cookies for everything imaginable.</span>
+      <button type="button">Accept</button>
+    </div>
+  </body>
+</html>

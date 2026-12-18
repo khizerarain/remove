@@ -1,0 +1,5 @@
+.chrome-test-profile/
+.chrome-test-profile2/
+.chrome-live-test/
+node_modules/
+*.log

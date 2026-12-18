@@ -1,0 +1,4 @@
+/* Hidden by Remove — kept in DOM so undo / re-apply works */
+[data-remove-hidden="1"] {
+  display: none !important;
+}
